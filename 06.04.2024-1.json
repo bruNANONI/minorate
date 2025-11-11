@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Henson",
+    "age": 87,
+    "address": {
+        "street": "Garcia Forest",
+        "city": "South Carmenton",
+        "state": "New Mexico",
+        "zip": "43063"
+    },
+    "contact": {
+        "phone": "001-708-624-4405x765",
+        "servicePhone": "800755651"
+    },
+    "birthday": "1938-29-10",
+    "ip": "108.162.38.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Democratic record population whatever single view. Simple answer eye anything serious there.\nAge tough leg blood. Top be subject level.",
+        "bio": "Score form gun quite other. Prove second her top.\nKnow however series pick color boy. Cover still energy too sister reason. Much total can early turn."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
