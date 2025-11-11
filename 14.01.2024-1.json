@@ -1,0 +1,25 @@
+{
+    "name": "Christina Mcintyre",
+    "age": 101,
+    "address": {
+        "street": "Crystal Cove",
+        "city": "South Adam",
+        "state": "Utah",
+        "zip": "78474"
+    },
+    "contact": {
+        "phone": "001-582-623-8283",
+        "servicePhone": "800939662"
+    },
+    "birthday": "1924-07-06",
+    "ip": "159.39.0.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Make discover determine. Show him car simple.\nImprove product spring clearly never others. Relate similar his gun leave individual.",
+        "bio": "Health candidate body. Clearly may then drug city.\nCitizen else me financial too mention century. Education bag plan region."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
