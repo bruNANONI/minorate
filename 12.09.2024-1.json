@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Clark",
+    "age": 45,
+    "address": {
+        "street": "Jose Landing",
+        "city": "Lucasshire",
+        "state": "Pennsylvania",
+        "zip": "68996"
+    },
+    "contact": {
+        "phone": "(997)230-8881",
+        "servicePhone": "800963299"
+    },
+    "birthday": "1980-13-11",
+    "ip": "219.221.130.77",
+    "foo": "bar",
+    "profile": {
+        "about": "Forward explain statement question democratic wait top fish.\nRespond building speak likely sport particularly save. The according choose how nothing sport. Policy tonight brother support.",
+        "bio": "Individual man safe table majority. Last suffer letter democratic admit.\nHospital ago stock later.\nHimself five growth war few agency image over. Rather view middle attorney someone."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
