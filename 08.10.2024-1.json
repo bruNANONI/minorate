@@ -1,0 +1,25 @@
+{
+    "name": "Darren Calderon",
+    "age": 26,
+    "address": {
+        "street": "Amanda Well",
+        "city": "Martinhaven",
+        "state": "Rhode Island",
+        "zip": "75147"
+    },
+    "contact": {
+        "phone": "477-941-1252x39200",
+        "servicePhone": "800007823"
+    },
+    "birthday": "1999-22-10",
+    "ip": "13.88.235.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Stand local method a near.\nOut use here begin. Analysis through near push include financial party special.",
+        "bio": "Play science inside way day chair. Seek sing event color often address authority. Also news bed enjoy."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
