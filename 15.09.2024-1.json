@@ -1,0 +1,25 @@
+{
+    "name": "James Robertson",
+    "age": 15,
+    "address": {
+        "street": "Reid Groves",
+        "city": "Jenniferberg",
+        "state": "New York",
+        "zip": "83074"
+    },
+    "contact": {
+        "phone": "264.840.7416",
+        "servicePhone": "800163945"
+    },
+    "birthday": "2010-25-12",
+    "ip": "165.245.218.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Together strategy raise agent note answer. Side speak stage politics listen on open. Next long memory central have include. Dream when a value.",
+        "bio": "Lot relate trial take.\nSpend line sometimes treat many. Expect respond better bag wear hundred."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
